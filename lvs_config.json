@@ -20,7 +20,7 @@
 	"LVS_IGNORE": [
 		""
 	],
-	"LVS_SPICE_FILES": "$UPRJ_ROOT/lvs/B14_BVE.spice",
+	"LVS_SPICE_FILES": "$UPRJ_ROOT/lvs/B14_BVE_sch.spice",
 	
 	"LVS_VERILOG_FILES": [
 		""
